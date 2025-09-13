@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core medical theme colors */
+    --background: 210 20% 98%;
+    --foreground: 210 40% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 15%;
+
+    /* Medical blue theme */
+    --primary: 213 94% 68%;
+    --primary-foreground: 0 0% 100%;
+    --primary-dark: 213 94% 50%;
+
+    /* Wellness green */
+    --secondary: 142 76% 36%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 142 76% 85%;
+
+    /* Health accent colors */
+    --wellness: 162 100% 40%;
+    --wellness-foreground: 0 0% 100%;
+    --wellness-light: 162 100% 95%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 38 92% 95%;
+
+    --danger: 0 84% 60%;
+    --danger-foreground: 0 0% 100%;
+    --danger-light: 0 84% 95%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 210 40% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 213 94% 68%;
+
+    --radius: 0.75rem;
+
+    /* Medical gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(213 94% 68%), hsl(213 94% 50%));
+    --gradient-wellness: linear-gradient(135deg, hsl(142 76% 36%), hsl(162 100% 40%));
+    --gradient-hero: linear-gradient(135deg, hsl(213 94% 68%) 0%, hsl(142 76% 36%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(210 20% 98%) 100%);
+    
+    /* Medical shadows */
+    --shadow-medical: 0 4px 20px -2px hsl(213 94% 68% / 0.1);
+    --shadow-wellness: 0 4px 20px -2px hsl(142 76% 36% / 0.1);
+    --shadow-card: 0 2px 10px -2px hsl(210 40% 8% / 0.1);
+    --shadow-hover: 0 8px 30px -4px hsl(213 94% 68% / 0.2);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    --background: 210 40% 2%;
+    --foreground: 0 0% 95%;
+
+    --card: 210 40% 4%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 210 40% 4%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 213 94% 68%;
+    --primary-foreground: 210 40% 2%;
+    --primary-dark: 213 94% 50%;
+
+    --secondary: 142 76% 36%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 142 76% 20%;
+
+    --wellness: 162 100% 40%;
+    --wellness-foreground: 0 0% 100%;
+    --wellness-light: 162 100% 20%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 40% 2%;
+    --warning-light: 38 92% 20%;
+
+    --danger: 0 84% 60%;
+    --danger-foreground: 0 0% 100%;
+    --danger-light: 0 84% 20%;
+
+    --muted: 210 40% 8%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 210 40% 8%;
+    --accent-foreground: 0 0% 95%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 217 32% 17%;
+    --input: 217 32% 17%;
+    --ring: 213 94% 68%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
